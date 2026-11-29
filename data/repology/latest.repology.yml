@@ -2,8 +2,8 @@
   srcname: try-rs
   binname: try-rs
   visiblename: try-rs
-  version: 1.7.14
-  origversion: 1.7.14-1
+  version: 1.7.17
+  origversion: 1.7.17-1
   status: newest
   summary: A blazing fast, Rust-based workspace manager for your temporary experiments
   maintainers:
@@ -15,9 +15,9 @@
   srcname: try-rs-bin
   binname: try-rs-bin
   visiblename: try-rs-bin
-  version: 1.7.13
-  origversion: 1.7.13-1
-  status: outdated
+  version: 1.7.17
+  origversion: 1.7.17-1
+  status: newest
   summary: try-rs is a CLI tool designed to manage the chaos of temporary projects.
   maintainers:
     - tassiovirginio@aur
@@ -39,7 +39,7 @@
   srcname: sysutils/try-rs
   binname: try-rs
   visiblename: sysutils/try-rs
-  version: 1.7.14
+  version: 1.7.17
   origversion: null
   status: newest
   summary: Workspace manager for your temporary experiments
@@ -50,7 +50,7 @@
 - repo: homebrew
   srcname: try-rs
   visiblename: try-rs
-  version: 1.7.14
+  version: 1.7.17
   origversion: null
   status: newest
   summary: Temporary workspace manager for fast experimentation in the terminal
