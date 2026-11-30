@@ -48,12 +48,12 @@ Total: **8,522** lines of code across **19** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 6 | 2 | 0 | 1 | 0 | 10 |
-| last60d | 2026-09-30 | 6 | 3 | 0 | 3 | 0 | 15 |
-| 90d | 2026-08-31 | 6 | 3 | 0 | 4 | 0 | 15 |
-| last180d | 2026-06-02 | 7 | 4 | 0 | 4 | 0 | 20 |
-| 360d | 2025-12-04 | 90 | 34 | 0 | 34 | 0 | 434 |
-| last720d | 2024-12-09 | 90 | 34 | 0 | 34 | 0 | 464 |
+| 30d | 2026-10-31 | 6 | 2 | 0 | 1 | 0 | 10 |
+| last60d | 2026-10-01 | 6 | 3 | 0 | 2 | 0 | 15 |
+| 90d | 2026-09-01 | 6 | 3 | 0 | 4 | 0 | 15 |
+| last180d | 2026-06-03 | 7 | 4 | 0 | 4 | 0 | 20 |
+| 360d | 2025-12-05 | 90 | 34 | 0 | 34 | 0 | 434 |
+| last720d | 2024-12-10 | 90 | 34 | 0 | 34 | 0 | 464 |
 
 ## Release assets
 
@@ -64,14 +64,6 @@ Total: **8,522** lines of code across **19** files in the top 5 languages.
 | [try-rs-windows-x86_64.exe](https://github.com/tassiovirginio/try-rs/releases/download/v1.7.17/try-rs-windows-x86_64.exe) | 913.5 KiB | `native/win/x64` |
 | [try-rs_1.7.17-1_amd64.deb](https://github.com/tassiovirginio/try-rs/releases/download/v1.7.17/try-rs_1.7.17-1_amd64.deb) | 471.6 KiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/try-rs). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.7.17` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for try-rs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `try-rs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +73,4 @@ Install metadata for try-rs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:48:34Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:50:29Z._
