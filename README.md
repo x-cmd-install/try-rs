@@ -38,7 +38,7 @@ Total: **8,522** lines of code across **19** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 293 · **Forks**: 18 · **Open issues**: 34 · **Contributors**: 14
+- **Stars**: 292 · **Forks**: 18 · **Open issues**: 34 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **8,522** lines of code across **19** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 1 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-13 | 6 | 3 | 0 | 2 | 0 | 15 |
-| 90d | 2026-09-13 | 6 | 3 | 0 | 4 | 0 | 15 |
-| last180d | 2026-06-15 | 6 | 3 | 0 | 4 | 0 | 17 |
-| 360d | 2025-12-17 | 90 | 34 | 0 | 34 | 0 | 418 |
-| last720d | 2024-12-22 | 90 | 34 | 0 | 34 | 0 | 464 |
+| 30d | 2026-11-13 | 3 | 1 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-14 | 6 | 3 | 0 | 2 | 0 | 15 |
+| 90d | 2026-09-14 | 6 | 3 | 0 | 4 | 0 | 15 |
+| last180d | 2026-06-16 | 6 | 3 | 0 | 4 | 0 | 17 |
+| 360d | 2025-12-18 | 89 | 34 | 0 | 34 | 0 | 366 |
+| last720d | 2024-12-23 | 90 | 34 | 0 | 34 | 0 | 464 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for try-rs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:47:52Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:15:19Z._
