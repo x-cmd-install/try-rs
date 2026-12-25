@@ -48,12 +48,12 @@ Total: **8,522** lines of code across **19** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 1 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-25 | 6 | 2 | 0 | 1 | 2 | 14 |
-| 90d | 2026-09-25 | 6 | 3 | 0 | 4 | 2 | 15 |
-| last180d | 2026-06-27 | 6 | 3 | 0 | 4 | 2 | 17 |
-| 360d | 2025-12-29 | 67 | 31 | 0 | 28 | 2 | 312 |
-| last720d | 2025-01-03 | 90 | 34 | 0 | 34 | 2 | 464 |
+| 30d | 2026-11-25 | 2 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-26 | 6 | 2 | 0 | 1 | 2 | 14 |
+| 90d | 2026-09-26 | 6 | 3 | 0 | 4 | 2 | 15 |
+| last180d | 2026-06-28 | 6 | 3 | 0 | 4 | 2 | 17 |
+| 360d | 2025-12-30 | 63 | 29 | 0 | 28 | 2 | 312 |
+| last720d | 2025-01-04 | 90 | 34 | 0 | 34 | 2 | 464 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for try-rs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:47:05Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:05:24Z._
