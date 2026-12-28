@@ -7,7 +7,7 @@
   status: newest
   summary: A blazing fast, Rust-based workspace manager for your temporary experiments
   maintainers:
-    - lmartinez-mirror@aur
+    - lmartinez-dev@aur
     - tassiovirginio@aur
   licenses:
     - MIT
@@ -32,7 +32,7 @@
   status: rolling
   summary: A blazing fast, Rust-based workspace manager for your temporary experiments
   maintainers:
-    - lmartinez-mirror@aur
+    - lmartinez-dev@aur
   licenses:
     - MIT
 - repo: freebsd
@@ -40,7 +40,7 @@
   binname: try-rs
   visiblename: sysutils/try-rs
   version: 1.7.17
-  origversion: null
+  origversion: 1.7.17_1
   status: newest
   summary: Workspace manager for your temporary experiments
   maintainers:
@@ -61,3 +61,40 @@
   origversion: null
   status: rolling
   summary: Temporary workspace manager for fast experimentation in the terminal
+- repo: vaur
+  srcname: try-rs
+  binname: try-rs
+  visiblename: try-rs
+  version: 1.7.17
+  origversion: 1.7.17-1
+  status: newest
+  summary: A blazing fast, Rust-based workspace manager for your temporary experiments
+  maintainers:
+    - lmartinez-dev@aur
+    - tassiovirginio@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: try-rs-bin
+  binname: try-rs-bin
+  visiblename: try-rs-bin
+  version: 1.7.17
+  origversion: 1.7.17-1
+  status: newest
+  summary: try-rs is a CLI tool designed to manage the chaos of temporary projects.
+  maintainers:
+    - tassiovirginio@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: try-rs-git
+  binname: try-rs-git
+  visiblename: try-rs-git
+  version: 0.1.18.r0.g50732a1
+  origversion: 0.1.18.r0.g50732a1-1
+  status: rolling
+  summary: A blazing fast, Rust-based workspace manager for your temporary experiments
+  maintainers:
+    - lmartinez-dev@aur
+  licenses:
+    - MIT
